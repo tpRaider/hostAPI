@@ -22,11 +22,11 @@
 
 | | |
 |---|---|
-| 🚀 **GitHub deploys** | Paste a repo link to deploy |
-| 🔁 **Auto-restart** | Recovers from crashes and reboots |
-| ⏳ **Expiry control** | Stops bots when their time ends |
-| 🔑 **Unique credentials** | Generated on first start |
-| 📜 **Logs** | Build and runtime logs through the API |
+| **GitHub deploys** | Paste a repo link to deploy |
+| **Auto-restart** | Recovers from crashes and reboots |
+| **Expiry control** | Stops bots when their time ends |
+| **Unique credentials** | Generated on first start |
+| **Logs** | Build and runtime logs through the API |
 
 ## 🧩 Supported Languages
 <p align="center">
